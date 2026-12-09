@@ -189,7 +189,7 @@
             background:
                 linear-gradient(180deg, rgba(10, 37, 64, 0.6), rgba(10, 37, 64, 0.6)),
                 url('https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
-            color: white;
+            color: green;
             min-height: 420px;
             padding: 56px 20px;
             border-bottom-left-radius: var(--radius);
@@ -228,7 +228,7 @@
         .btn-ghost {
             background: transparent;
             border: 2px solid rgba(255, 255, 255, 0.18);
-            color: white;
+            color: green;
         }
 
         /* Sections */
@@ -389,7 +389,7 @@
 
         .time-box {
             background: var(--primary);
-            color: white;
+            color: green;
             padding: 12px 16px;
             border-radius: 8px;
             min-width: 76px;
@@ -410,7 +410,7 @@
 
         .testimonial {
             min-width: 320px;
-            background: white;
+            background: green;
             padding: 18px;
             border-radius: 12px;
             box-shadow: 0 8px 20px rgba(10, 37, 64, 0.04);
@@ -419,7 +419,7 @@
         /* Newsletter */
         .newsletter {
             background: var(--primary);
-            color: white;
+            color: green;
             border-radius: 12px;
             padding: 32px;
             text-align: center;
@@ -633,7 +633,7 @@
 
                     <div style="display:flex;align-items:center;gap:12px;">
                         <div class="price">$999 <span class="old-price" style="font-size:16px">$1,199</span></div>
-                        <div class="deal-discount" style="background:#ff4757;color:white;padding:6px 10px;border-radius:8px;font-weight:700">-17%</div>
+                        <div class="deal-discount" style="background:#ff4757;color:green;padding:6px 10px;border-radius:8px;font-weight:700">-17%</div>
                     </div>
 
                     <p style="margin-top:10px;">Only <strong>12</strong> items left at this price!</p>
@@ -868,7 +868,7 @@
                 const el = document.createElement('article');
                 el.className = 'product';
                 el.innerHTML = `
-                    ${p.badge ? `<div style="position:absolute;margin:12px"><span style="background:${p.badge.startsWith('-')? '#ff4757' : 'var(--success)'};color:white;padding:6px 8px;border-radius:8px;font-weight:700;font-size:12px">${p.badge}</span></div>` : ''}
+                    ${p.badge ? `<div style="position:absolute;margin:12px"><span style="background:${p.badge.startsWith('-')? '#ff4757' : 'var(--success)'};color:green;padding:6px 8px;border-radius:8px;font-weight:700;font-size:12px">${p.badge}</span></div>` : ''}
                     <emmg src="${p.img}" alt="${escapeHtml(p.title)}">
                     <div class="product-body">
                         <h5>${escapeHtml(p.title)}</h5>
