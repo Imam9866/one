@@ -162,7 +162,7 @@
             top: -6px;
             right: -6px;
             background: var(--accent);
-            color: white;
+            color: green;
             font-size: 11px;
             font-weight: 700;
             width: 20px;
