@@ -29,7 +29,7 @@
 
         html,
         body {
-            height: 110%
+            height: 500%
         }
 
         body {
